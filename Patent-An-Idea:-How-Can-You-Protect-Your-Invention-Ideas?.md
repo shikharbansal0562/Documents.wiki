@@ -55,7 +55,7 @@ If somebody uses a symbol that may be confused with what you’re making then yo
 **A summary of Differences:**
 
 | Patent        |Copyright         | Trademark  |
-| :-------------: |:-------------:| 👍 -----:|
+| :-------------: |:-------------:|  :-----:|
 | Protects Invention only | Protects works of ownership only | Protects the name, symbol, or device used to identify a brand or service. |
 | Registered with patent and Trademark Office      | Registered with library of congress or copyright office.       |   Registered with patent and Trademark office |
 
